@@ -1,7 +1,7 @@
 
 - [Staircase Procedure](#staircase procedure)
 - [Main Task Structure](#main task structure)
-- [Trial Structure](#trial structure)
+- [Trial Structure](#trial-structure)
   - [Prestimulus Period](#prestimulus period)
   - [Stimulus Presentation Window](#stimulus presentation window)
   - [Poststimulus Waiting Period](#poststimulus waiting period)
