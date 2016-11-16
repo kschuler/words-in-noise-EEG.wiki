@@ -28,6 +28,11 @@
 
 ## Trial Structure
 
+| Kelly's Instructions | Katie's Code |
+|---|---|
+|Each trial is 5 sec long, with an inter-trial interval of 1 sec (so, 6 sec total)|Katie does X|
+|Inter-trial interval (not pictured, occurs before/after each trial): 1 sec duration, no sound, gray fixation cross.|Katie does X|
+
 ### Prestimulus Period
 
 ### Stimulus Presentation Window
