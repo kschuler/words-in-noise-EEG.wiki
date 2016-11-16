@@ -1,11 +1,11 @@
 
-- [Staircase Procedure](#staircase procedure)
-- [Main Task Structure](#main task structure)
+- [Staircase Procedure](#staircase-procedure)
+- [Main Task Structure](#main-task-structure)
 - [Trial Structure](#trial-structure)
-  - [Prestimulus Period](#prestimulus period)
-  - [Stimulus Presentation Window](#stimulus presentation window)
-  - [Poststimulus Waiting Period](#poststimulus waiting period)
-  - [Answer choice](#Poststimulus waiting period)
+  - [Prestimulus Period](#prestimulus-period)
+  - [Stimulus Presentation Window](#stimulus-presentation-window)
+  - [Poststimulus Waiting Period](#poststimulus-waiting-period)
+  - [Answer choice](#answer-choice)
 
 ## Staircase Procedure
 
