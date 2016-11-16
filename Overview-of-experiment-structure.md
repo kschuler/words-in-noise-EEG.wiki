@@ -5,7 +5,7 @@
   - [Prestimulus Period](#prestimulus period)
   - [Stimulus Presentation Window](#stimulus presentation window)
   - [Poststimulus Waiting Period](#poststimulus waiting period)
-  - [Answer choice](#poststimulus waiting period)
+  - [Answer choice](#Poststimulus Waiting Period)
 
 ## Staircase Procedure
 
