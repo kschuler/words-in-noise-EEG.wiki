@@ -35,8 +35,35 @@
 
 ### Prestimulus Period
 
+| Kelly's Instructions | Katie's Code |
+|---|---|
+|1 sec duration|Katie does X|
+|Noise always present (should sound identical in all trial types)|Katie does X|
+|Visual input is either “H” or “E” centered on screen in black text indicating Hard or Easy trial|Katie does X|
+
 ### Stimulus Presentation Window
+
+| Kelly's Instructions | Katie's Code |
+|---|---|
+|2 sec duration|Katie does X|
+|Noise is constant – should be no interruption, should sound continuous from prestimulus period|Katie does X|
+|Stimulus onset occurs at a variable point within 2 sec window such that stimulus concludes within window (Need to output stimulus onset and offset times for each trial, such that we know which stimulus occurred at which time point)|Katie does X|
+|Visual Input: differs depending on condition|Katie does X|
+|Auditory and Environ – scrambled image that matches low level vis properties of faces. (perhaps we should load a video but not show it to keep delay time constant?)|Katie does X|
+|AV – visual input is video of me speaking. Video appears at start of presentation window (2sec mark), but doesn't play. Video plays at randomized onset time within window.|Katie does X|
 
 ### Poststimulus Waiting Period
 
+
+| Kelly's Instructions | Katie's Code |
+|---|---|
+|1 sec duration|Katie does X|
+|No sound, red fixation cross|Katie does X|
+
+
 ### Answer choice
+| Kelly's Instructions | Katie's Code |
+|---|---|
+|Ends when response is made, times out after 3 seconds|Katie does X|
+|No sound|Katie does X|
+|Visual input: 4 answer choices, correct answer location varies, key presses to choose: arrange choices in plus sign pattern (not as pictured), use arrow keys as response keys|Katie does X|
